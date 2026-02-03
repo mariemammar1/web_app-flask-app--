@@ -1,0 +1,25 @@
+{# app/templates/bootstrap_wtf.html #}
+{% macro form_field(field, autofocus=False) %}
+  <div class="mb-3">
+    {{ field.label(class='form-label') }}
+    {# Add 'is-invalid' if field has errors #}
+    {{ field(class='form-control' + (' is-invalid' if field.errors else ''), autofocus=autofocus) }}
+    {% for error in field.errors %}
+      <div class="invalid-feedback">{{ error }}</div>
+    {% endfor %}
+  </div>
+{% endmacro %}
+
+{% macro quick_form(form) %}
+  <form method="post" novalidate>
+    {{ form.hidden_tag() }}
+    {% set first = true %}
+    {% for field in form %}
+      {# skip hidden or CSRF handled in hidden_tag #}
+      {% if field.type != 'CSRFTokenField' and field.type != 'HiddenField' %}
+        {{ form_field(field, autofocus=first) }}
+        {% set first = false %}
+      {% endif %}
+    {% endfor %}
+  </form>
+{% endmacro %}

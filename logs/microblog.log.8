@@ -1,0 +1,134 @@
+2025-10-11 22:46:02,350 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:07:50,254 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:08:04,885 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:08:21,765 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:13:18,105 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:14:03,191 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:15:45,596 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:19:33,584 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:54:37,823 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-12 23:57:34,859 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-13 00:02:28,402 ERROR: Exception on /login [POST] [in C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\routes.py", line 33, in login
+    if user is None or not user.check_password(form.password.data):
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\models.py", line 49, in check_password
+    return check_password_hash(self.password_hash, password)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\werkzeug\security.py", line 135, in check_password_hash
+    method, salt, hashval = pwhash.split("$", 2)
+                            ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'split'
+2025-10-13 00:07:47,136 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-14 08:55:32,300 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-28 08:41:59,928 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-10-30 10:44:57,310 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-02 23:08:57,288 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-02 23:09:07,717 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-02 23:16:32,986 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-02 23:17:07,998 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:17:58,177 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:19:17,604 ERROR: Exception on /login [POST] [in C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\routes.py", line 33, in login
+    if user is None or not user.check_password(form.password.data):
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\models.py", line 49, in check_password
+    return check_password_hash(self.password_hash, password)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\werkzeug\security.py", line 135, in check_password_hash
+    method, salt, hashval = pwhash.split("$", 2)
+                            ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'split'
+2025-11-06 00:25:46,965 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:31:20,792 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:32:04,860 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:37:46,506 INFO: Microblog startup [in C:\Users\Ammar\microblog\app\__init__.py:45]
+2025-11-06 00:37:50,881 ERROR: Exception on /user/admin [GET] [in C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\routes.py", line 69, in user
+    posts = user.posts.order_by(Post.timestamp.desc())
+            ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WriteOnlyCollection' object has no attribute 'order_by'
+2025-11-06 00:37:57,209 ERROR: Exception on /user/admin [GET] [in C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\routes.py", line 69, in user
+    posts = user.posts.order_by(Post.timestamp.desc())
+            ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WriteOnlyCollection' object has no attribute 'order_by'
+2025-11-06 00:38:06,782 ERROR: Exception on /user/admin [GET] [in C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\venv\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ammar\microblog\app\routes.py", line 69, in user
+    posts = user.posts.order_by(Post.timestamp.desc())
+            ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'WriteOnlyCollection' object has no attribute 'order_by'
